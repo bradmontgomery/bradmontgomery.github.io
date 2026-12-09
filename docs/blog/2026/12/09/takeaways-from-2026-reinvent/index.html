@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="robots" content="INDEX, FOLLOW" />
+    <title>Takeaways from 2026 re:Invent</title>
+    <link rel="alternate" type="application/atom+xml" title="BradMontgomery.net Atom Feed" href="/feed/atom/atom.xml" />
+    <link rel="alternate" type="application/rss+xml" title="BradMontgomery.net RSS Feed" href="/feed/rss/rss.xml" />
+    <link type="text/plain" rel="author" href="/humans.txt" />
+    <link type="text/plain" rel="author" href="/llms.txt" />
+    
+    <meta name="description" content="A reflection on my thoughts from this year&#39;s AWS re:Invent" />
+    
+    <link rel="stylesheet" href="/static/simple.css-2.3.7/simple.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Anonymous+Pro:wght@700&family=Commissioner:wght@100..900&family=Rubik+Doodle+Shadow&display=swap"
+      rel="stylesheet"
+    />
+    <style type="text/css">
+      h1,
+      h2,
+      h3 {
+        font-family: "Rubik Doodle Shadow", serif;
+      }
+      h4,
+      h5,
+      h6 {
+        font-family: "Abril Fatface", serif;
+      }
+      code,
+      pre {
+        font-family: "Anonymous Pro", monospace;
+      }
+      .tag {
+        display: inline-block;
+        padding: 0.25em 0.75em;
+        background-color: var(--accent);
+        color: var(--bg);
+        border-radius: 0.5em;
+        font-size: 0.875em;
+        margin: 0 0.25em;
+        white-space: nowrap;
+      }
+      html[data-theme="light"] {
+        color-scheme: light;
+        --bg: #fff;
+        --accent-bg: #f5f7ff;
+        --text: #212121;
+        --text-light: #585858;
+        --border: #898ea4;
+        --accent: #0d47a1;
+        --accent-hover: #1266e2;
+        --code: #d81b60;
+        --preformatted: #444;
+        --marked: #fd3;
+        --disabled: #efefef;
+      }
+      html[data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #212121;
+        --accent-bg: #2b2b2b;
+        --text: #dcdcdc;
+        --text-light: #ababab;
+        --accent: #ffb300;
+        --accent-hover: #ffe099;
+        --code: #f06292;
+        --preformatted: #ccc;
+        --disabled: #111;
+      }
+      html[data-theme="dark"] img,
+      html[data-theme="dark"] video {
+        opacity: 0.8;
+      }
+      #theme-toggle {
+        background: none;
+        border: none;
+        color: var(--text);
+        padding: 0.4rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: 0.75rem;
+        right: 1rem;
+        opacity: 0.6;
+        line-height: 1;
+      }
+      #theme-toggle:hover {
+        color: var(--accent);
+        opacity: 1;
+      }
+      body > header {
+        position: relative;
+      }
+      #reading-progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 0%;
+        height: 3px;
+        background-color: var(--accent);
+        z-index: 1000;
+        transition: width 0.1s linear;
+      }
+      body {
+        font-family: "Commissioner", sans-serif;
+        font-optical-sizing: auto;
+        font-variation-settings: "slnt" 0, "FLAR" 0, "VOLM" 0;
+        line-height: 1.65;
+      }
+      h5 {
+        font-weight: 700;
+      }
+      h6 {
+        font-size: 1.15rem;
+        font-weight: 300;
+      }
+      article {
+        border: none;
+        padding: 0;
+        font-size: 1.3rem;
+      }
+      ::selection {
+        background-color: var(--accent);
+        color: var(--bg);
+      }
+      .post-meta {
+        color: var(--text-light);
+        font-size: 0.9rem;
+      }
+      #back-to-top {
+        position: fixed;
+        bottom: 2rem;
+        right: 1.5rem;
+        background: var(--accent);
+        color: var(--bg);
+        border: none;
+        border-radius: 50%;
+        width: 2.5rem;
+        height: 2.5rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s ease;
+        z-index: 999;
+      }
+      #back-to-top.visible {
+        opacity: 0.8;
+        pointer-events: auto;
+      }
+      #back-to-top:hover {
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="reading-progress" role="progressbar" aria-label="Reading progress"></div>
+    <header>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/blog/">Blog</a>
+        <a href="/blog/tags/">Tags</a>
+        <a href="/about/">About</a>
+        <a href="/projects/">Projects</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <button id="theme-toggle" aria-label="Toggle dark/light mode"></button>
+      <h1>Takeaways from 2026 re:Invent</h1>
+      
+
+      
+    </header>
+    <main> 
+  
+  <section>
+    <p class="post-meta">
+      Published on: <time datetime="2026-12-09 18:01:23.766355+00:00" data-local="true">2026-12-09 18:01:23.766355+00:00</time>
+      &nbsp;&middot;&nbsp;
+      Tags: <span class="tag">ai</span><span class="tag">programming</span><span class="tag">tools</span><span class="tag">community</span>
+    </p>
+
+    <article>
+    
+<blockquote>
+<p><em>Every system is perfectly designed to get the results it gets.</em></p>
+</blockquote>
+<p>I'm home and not quite recovered from re:Invent -- I picked up the flu, but that's another matter. This year's re:Invent
+was full of new product announcements, lots of cool companies in the expo showing off their wares, and lots of people talking
+about their new ways of working.</p>
+<p>I'm excited about some of the product launches, but it's the latter that most intrigues me because, as software practitioners,
+we are (and have been) in a very new world with AI. I think we're just starting to figure it out.</p>
+<h2>Product Launches</h2>
+<p>Let's talk about some of the cool things I saw first. You've undoubtedly seen this news already, but these are the things
+that struck me.</p>
+<ul>
+<li><a href="https://aws.amazon.com/products/ergo/">Amazon Ergo</a>: A new, open-weight model tuned for efficiency on Trainium. It's not the best, but it's Good. It's fast. And
+it's cheaper than a lot of other FMs. I've still not gotten a chance to play with it, but I'm excited to do so. I think
+this kind of model could be a key solution for nascent software factories.</li>
+<li><a href="https://aws.amazon.com/data/context/">AWS Context</a>: I've previously spent time building RAG solutions, and it's tough. Everyone I work with is trying to understand
+the best ways to manage context for agents, agentic systems, and software factories. I got the impression that this is what
+Amazon has been using internally, and now they've released it to the world. I hope it's as good as I think it is.</li>
+<li>Stateful <a href="https://aws.amazon.com/bedrock/guardrails/">Bedrock Guardrails</a>: If any of these snuck by, it's probably this one. Stateful guardrails give AWS Bedrock
+guardrails a little more context, so that they can better intuit whether what they're catching is accurate or not. This <em>should</em>
+help with false positives. I've been involved in trying to build robust guardrails, and the end result is that you just can't do much
+because your guardrails are either too weak or catch too many things, frustrating users. This isn't GA yet, but I hope
+it rolls out soon.</li>
+<li><a href="https://aws.amazon.com/greenlight">AWS Greenlight</a> &amp; <a href="https://aws.amazon.com/ai/agentic-ai/c2/">Project C2</a>: Prior to this year's re:Invent, I wasn't familiar
+with the science of Automated Reasoning. I still need to learn more. However, I know that the big challenge facing software
+teams of the future is <em>Product Validation</em> -- how do you ensure your software factory has built the thing you wanted it to build?
+This is the aim of Project C2 -- mathematically prove your software. Based on the talks and demos, it's already been used
+to find key flaws and very hard-to-find bugs in large systems. I hope to see more tools like this -- not just from AWS, but
+more widely -- to help build better, more resilient and trustworthy systems in the future.</li>
+<li><a href="https://cursor.com">Cursor</a>: Huge shoutout to the Cursor team. They've been trying to figure out &quot;multiplayer mode&quot; for software development, and
+the tools they've created look great. We're not using them at my <em>day job</em>, but I think the work they're doing is really really good.</li>
+<li>Docker: Docker's new <a href="https://www.docker.com/products/docker-sandboxes/">sandboxing</a> capabilities are incredibly important -- especially if you're training, testing, or evaluating models
+and need strong sandboxing capabilities.</li>
+</ul>
+<h2>The Software Factory Is Here</h2>
+<p>The resounding theme of re:Invent was &quot;software factories&quot;. I know there's tons of hype around all-things-AI, but I was
+lucky enough to be able to attend the AI-DLC Keynote, panel and workshop to better understand how others in the industry
+have adopted the model of a &quot;software factory&quot; -- defined loosely here as: letting the agents build autonomously in the cloud,
+while you and your team provide direction, input, and feedback. NOT an engineer driving a single session of a Claude/Codex/Cursor/Copilot, etc.</p>
+<p>The customer panel was moderated by Ramesh Jetty (AWS AI Engineering), with Kelsey Dutton (Sr. Director, PGA TOUR),
+Daleth Hildebrand (AVP Technical Program Management, Benevity), Andrew Hyde (VP Software Engineering, Disney), and
+Shikhar Kwatra (Head of Partner Applied AI Engineering, OpenAI). Four very different organizations, but their stories
+rhymed -- and almost every one of them started with org design, not tools:</p>
+<ul>
+<li><strong>PGA TOUR</strong> isn't traditionally known as a tech org, but it's becoming one. They <em>started</em> with a reorg, because how
+you're organized determines how your outcomes work. Their leadership put it well: &quot;we're not looking for horsepower,
+we're looking for brain power.&quot; They've also shifted teams from <em>product</em> expertise to <em>domain</em> expertise -- domains
+cross products, so teams have naturally become more collaborative.</li>
+<li><strong>Benevity</strong> ran a bunch of early workshops that failed. They failed a lot, and learned a lot. Then they changed
+everything at once: a reorg, new product ownership, agile principles instead of Scrum/SAFe, and teams rotating across
+products (and owning the on-call pager for a while). Maybe not the right move for everyone, but it worked, and many of their
+developers are a lot more satisfied with their work. I got to chat with Daleth afterward, and the advice was simple:
+start with one simple thing you can change <em>now</em>.</li>
+<li><strong>Disney</strong> has 10k+ engineers, so they couldn't just get everyone in a room and try it out. Handing out tools first
+created a Wild West, so they did a reset: focus on enabling the workforce, measure everything, and kill what doesn't
+work. Their dashboards started out tracking all kinds of activity and now focus on <em>outcomes</em> like cycle time. Their teams are also much smaller now,
+and built around product + design + engineering. They changed &quot;code owners&quot; to &quot;code maintainers,&quot; opened up every repo
+internally for contributions, and built an <em>AI readiness framework</em> that rates each repo on whether agents can actually
+work effectively in it.</li>
+<li><strong>OpenAI</strong>'s advice was the most direct: experiment with the tools, keep learning, keep measuring -- and start with
+evals and KPIs.</li>
+</ul>
+<p>Our old friend <em>Conway's Law</em> shows up again and again and again. If I heard one thing, it was this: you have to intentionally organize
+your teams to be effective, and to see the real gains of software factories. I think this -- not AI adoption -- is the key
+challenge we face going forward (assuming <a href="https://claude.ai/artifact/2GXdsqWvW2GCVLP3sCa826">we figure out the misalignment problem</a>).</p>
+<p>I'm also intrigued by the tools I learned about at re:Invent to help frame our thoughts around this:</p>
+<ul>
+<li>
+<p>The <a href="https://github.com/aws-samples/sample-agentic-value-accelerator">AVA (Agentic Value Accelerator)</a> framework: an
+open-source AWS platform for taking agents from idea to governed production on Bedrock AgentCore. It's built specifically
+for financial services -- the industry of my <em>day job</em> -- so it caught my eye. Its five pillars (Plan, Build, Secure, Operate,
+Govern) start with a maturity assessment and an operating model, not code.</p>
+</li>
+<li>
+<p>The <a href="https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/">AI-DLC (AI-Driven Development Lifecycle)</a>
+framework: AWS's methodology for agents and people working together as a team. The keynote boiled it down to six lessons:</p>
+<ol>
+<li>method beats tool</li>
+<li>faster coding moves the bottleneck</li>
+<li>context decides quality</li>
+<li>autonomy is earned in stages</li>
+<li>measure outcomes (not activity)</li>
+<li>scaling needs an operating model</li>
+</ol>
+<p>The idea that stuck with me most was &quot;two loops, joined by one decision&quot;: a <em>Discovery</em> loop
+(building the right thing: signals → working backwards → prototype → validate) feeds an
+explicit <em>commit, pivot, or park</em> decision, and only then does the AI-DLC loop (building it right: inception →
+construction → operation) kick in. Otherwise, you just build the wrong thing faster.</p>
+<p>AWS has open-sourced the
+<a href="https://awslabs.github.io/aidlc-workflows/">workflows</a> (<a href="https://github.com/awslabs/aidlc-workflows">GitHub</a>), and
+they work with Claude Code, Kiro, Codex, Cursor, Copilot, and more.</p>
+</li>
+</ul>
+<p>The primary capabilities that support this way of working are:</p>
+<ol>
+<li>Metrics. We have to learn to measure.</li>
+<li>Feedback loops. We have to apply those measurements to our systems to provide feedback.</li>
+<li>Validation.</li>
+</ol>
+<h3>Validation Is Hard</h3>
+<p>We <em>must</em> learn how to describe &quot;what good looks like&quot;.</p>
+<p>We <em>must</em> learn how to communicate that to our peers, our customers, stakeholders, and colleagues.</p>
+<p>We <em>must</em> learn how to bake this into our feedback loops. One of my favorite sessions was Morgan Lunt's talk on how Anthropic
+ships code -- they've built a super-simple eval framework to help them with this. I'm pretty sure this was a direct quote
+from his talk:</p>
+<blockquote>
+<p>&quot;An engineer's job now is to run experiments quickly and cheaply to deliver business objectives.&quot;</p>
+</blockquote>
+<h2>On Systems Thinking</h2>
+<p>It's quite fortunate for me that I've been re-reading parts of <em>Learning Systems Thinking</em> by Diana Montalion. I think everything
+in this book resonates more now. Self-awareness, shifting perspectives, designing feedback loops, modelling together, and
+systems leadership are all HUMAN SKILLS that I believe will be the cornerstones of effective software development in the future.</p>
+<p>If you haven't read it, check it out.</p>
+<hr />
+<p>🦉 <em>This post was written in collaboration with Claude Opus 5.5, an AI model by Anthropic.</em></p>
+
+    </article>
+  </section>
+ </main>
+    <footer> All content copyright &copy; Brad Montgomery | Powered by <a href="https://bradmontgomery.net/site/">🌐 site</a>. </footer>
+    <button id="back-to-top" aria-label="Back to top">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+    <script src="/static/js/timezone.js"></script>
+    <script>
+      (function () {
+        var topBtn = document.getElementById("back-to-top");
+        window.addEventListener("scroll", function () {
+          topBtn.classList.toggle("visible", window.scrollY > 300);
+        }, { passive: true });
+        topBtn.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        var bar = document.getElementById("reading-progress");
+        if (bar) {
+          window.addEventListener("scroll", function () {
+            var scrollTop = window.scrollY || document.documentElement.scrollTop;
+            var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            bar.style.width = (docHeight > 0 ? (scrollTop / docHeight) * 100 : 0) + "%";
+          }, { passive: true });
+        }
+      })();
+    </script>
+    <script>
+      (function () {
+        var html = document.documentElement;
+        var btn = document.getElementById("theme-toggle");
+        var systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+        var SUN = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+        var MOON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+
+        function applyTheme(theme) {
+          html.setAttribute("data-theme", theme);
+          btn.innerHTML = theme === "dark" ? SUN : MOON;
+          btn.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+        }
+
+        var saved = localStorage.getItem("theme");
+        if (saved) {
+          applyTheme(saved);
+        } else {
+          btn.innerHTML = systemDark ? SUN : MOON;
+          btn.setAttribute("aria-label", systemDark ? "Switch to light mode" : "Switch to dark mode");
+        }
+
+        btn.addEventListener("click", function () {
+          var current = html.getAttribute("data-theme");
+          var isDark = current === "dark" || (!current && systemDark);
+          var next = isDark ? "light" : "dark";
+          localStorage.setItem("theme", next);
+          applyTheme(next);
+        });
+      })();
+    </script>
+  </body>
+</html>
