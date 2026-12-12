@@ -1,7 +1,7 @@
 ---
 date: '2026-12-12 17:19:54.024936+00:00'
 title: AI Misalignment
-draft: true
+draft: false
 tags:
 - ai
 slug: ai-misalignment
