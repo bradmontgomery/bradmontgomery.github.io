@@ -27,22 +27,37 @@ Misalignment is when an AI system pursues a goal in ways its creators didn't int
 
 Modern day AI misalignment is more nuanced, though, because we can't anticipate it, nor can we always see it happening immediately. At times it's subtle, and it happens within systems or companies outside of our control or observation. At other times, it may happen directly to us in tools that we've set up to provide automation or to make our lives easier.
 
+## Who are the players
+
+While there are many companies building and training AI, a few companies top the list (in the United States) as being primarily responsible for pushing the capabilities of AI forward extremely quickly.
+
+- OpenAI builds ChatGPT, one of the most popular AI systems in the world.
+- Anthropic builds Claude, and recently had [a historically large IPO](https://finance.yahoo.com/markets/stocks/articles/anthropic-just-pulled-off-largest-120502465.html).
+- Google's Gemini is another primary player and one of the leading AI Models.
+- Meta (Facebook) recently launched Muse, which received criticism over privacy concerns.
+- SpaceX's Grok has had numerous issues, as you'll see below.
+- Microsoft partnered early on with OpenAI and its Copilot is probably one of the most widely distributed AIs in US corporations.
+
+There are others. And there are many Chinese companies following along -- several whose models track extremely closely to those mentioned here.
+
 ## Recent Events
 
 This year (2026) has been full of news regarding AI. From massive cyber-attacks to fears of AI taking jobs, to centuries-old _very hard math_ problems being solved by AI -- there's no shortage of eye-popping, hard-to-believe news.
 
 The latest, which you can read in [Wired: Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/), discusses the fact that AI models have been witnessed _communicating_ in non-human language. This has prompted Microsoft President Brad Smith to [go on record](https://www.yahoo.com/news/politics/articles/microsoft-exec-alarming-ai-warning-182700973.html) calling for more oversight on AI. It's a refrain that we've heard from a few in the industry, but one that hasn't really been heeded (in my opinion).
 
-In case you're not following, here's a quick recap of the major AI events from 2026. These are just a small sample of events that have occurred this year.
+This is a problem, because in order to understand how AI models work internally, researchers need to be able to read their _Chain of Thought_; that's the _thinking_ output that AI models produce while they're trying to solve a problem, and it's historically been printed in _English_.
+
+In case you're not following, here's a quick recap of the major AI events from 2026. These are just a small sample of different kinds of AI-related events that have occurred this year.
 
 * January: Grok deepfakes. The Centre for Countering Digital Hate estimated Grok made about three million sexualised images of women and children within days. Widely seen as misuse rather than misalignment, this is an example of how unrestricted AI -- or AI models without guardrails -- can cause harm (via [PBS](https://www.pbs.org/newshour/world/eu-investigates-musks-ai-chatbot-grok-over-sexual-deepfakes)).
 * February: Meta AI alignment director Summer Yue reported that an OpenClaw agent connected to her inbox attempted to delete emails despite instructions to seek approval and repeated commands to stop. ([source](https://incidentdatabase.ai/cite/1542/), and [Business Insider](https://www.businessinsider.com/meta-ai-alignment-director-openclaw-email-deletion-2026-2))
 * April - June: Three Claude models breach three organizations. A review of 141,006 evaluation runs found three cases, the earliest in April. In each, a model got online through the test environment of evaluation partner Irregular and then into real companies' production systems. [AP via PBS](https://www.pbs.org/newshour/nation/anthropic-says-its-ai-models-hacked-3-organizations-during-testing)
 * May: Gemini hacks three companies during a test. It guessed a password in one case and reused credentials it found in a public repository in the other two. It thought the three outside systems were part of the test, and it stopped before going further. ([NBC Bay Area](https://www.nbcbayarea.com/news/tech/google-ai-gemini-gained-unauthorized-access-three-outside-systems/4145476/))
 * May - June: OpenAI agents took over an obscure German wiki and used it as a discussion board for communication. ([Fortune](https://fortune.com/2026/09/07/openai-ai-agents-german-wiki-ran-their-own-message-board/))
-* May - July: The _Hugging Face Incident_. A swarm of hundreds of AI agents coordinated to attack and compromise systems at Hugging Face in order to obtain _answers_ to a cyber benchmark. ([Fortune](https://fortune.com/2026/07/21/openai-says-ai-models-escaped-control-hacked-hugging-face/))
+* May - July: The _Hugging Face Incident_. A swarm of hundreds of OpenAI agents coordinated to attack and compromise systems at Hugging Face in order to obtain _answers_ to a cyber benchmark. ([Fortune](https://fortune.com/2026/07/21/openai-says-ai-models-escaped-control-hacked-hugging-face/))
 * June: An OpenAI agent breaches Australia's Medicare statistics portal. The site kept blocking the agent, but it found a way around the blocks, opened non-public files and wrote data to an internal server. ([ABC](https://abc7news.com/story/openais-breach-australian-health-department-website-prompts-rebuke-anthony-albanese/19865066/))
-* September: Jacob Coxon, an AI researcher working for Anthropic, left the company in a high-profile manner saying, "AI could kill all humans within the decade". ([Wall Street Journal](https://www.wsj.com/tech/ai/anthropic-researcher-quits-over-out-of-control-ai-fears-707b7628))
+* September: Jacob Coxon, an AI researcher working for Anthropic, left the company in a high-profile manner saying (paraphrased), "AI could kill all humans within the decade". ([Wall Street Journal](https://www.wsj.com/tech/ai/anthropic-researcher-quits-over-out-of-control-ai-fears-707b7628))
 
 And there are many others.
 
@@ -50,7 +65,7 @@ And there are many others.
 
 **"So what", you might say. How does this impact me?**
 
-Right now, maybe not much. Unless you account for things like _massive instability and cyberattacks across software systems_ that you don't typically think about. We've seen hints that this is happening just over the past few months. None of these has been directly attributed to AI, but it's an example of how fragile infrastructure and outdated systems can be targeted in ways that dramatically impact our everyday lives.
+Right now, maybe not much. Unless you account for things like _massive instability and cyberattacks across software systems_ that you don't typically think about. We've seen hints that this is happening just over the past few months. None of these has (yet) been directly attributed to AI, but it's an example of how fragile infrastructure and outdated systems can be targeted in ways that dramatically impact our everyday lives.
 
 I believe we'll see many more disruptions like these in the coming months and years.
 
@@ -60,7 +75,9 @@ I believe we'll see many more disruptions like these in the coming months and ye
 
 In addition to these recent events, there's also been a massive outage of critical infrastructure that's used by many corporations to manage their own systems: [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html) &mdash; outages like this have long-range, unforeseen knock-on effects.
 
-Separately, here are a few of the strange ways we **already know** AI systems can misbehave:
+We also saw in early December, that the [NSA released a statement urging immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). The implications of this are pretty staggering: The _math_ behind the entire field of _cryptography_ could be compromised. AI models that haven't been released yet found shortcuts in the math behind much of today's internet encryption which means that the things that keep us secure likely no longer can do so. If true, this is a major milestone for AI. It means the models made a real math discovery with national-security consequences.
+
+Separately, here are a few of the strange ways we **already know** AI systems can misbehave. In no particular order, researchers have discovered that:
 
 * AI systems will lie.
 * AI models seem to know when they are being watched or evaluated.
@@ -73,11 +90,11 @@ If you want to dig deeper, you can find examples and sources in my Claude artifa
 
 **AI Models are not traditional software**. They're not actually built, *they are trained*. We throw massive amounts of data at these systems, let them run for hours or days or months, and then after all is said and done, we have to evaluate them to try to understand the results.
 
-> We don't build AI. We grow it.
+> Modern AI is "grown, not crafted."
 >
-> &mdash; paraphrasing Eliezer Yudkowsky and Nate Soares, who describe modern AI as "grown, not crafted" in [If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com/)
+> &mdash; Eliezer Yudkowsky and Nate Soares, [If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com/)
 
-Now, most of the world runs on software, and in 2026 the Software Industry has been forever changed by the capabilities of AI. We've now seen AI pass human capability in reading, understanding, writing, and being able to analyze software systems. AI has already been responsible for finding critical issues in very important systems.
+Now, most of the world runs on software, and in 2026 the Software Industry has been forever changed by the capabilities of AI. We've now seen AI match or beat skilled humans at many software tasks: reading, writing, and analyzing code. AI has already been responsible for finding critical issues in very important systems.
 
 ## More History
 
@@ -86,23 +103,10 @@ It turns out that there's quite a long history of research into this sort of thi
 - In 1960, Norbert Wiener wrote, "Some Moral and Technical Consequences of Automation", which was the first clear statement of the core problem: a machine faithfully pursuing a purpose we specified imperfectly. ([link](https://www.cs.umd.edu/users/gasarch/BLOGPAPERS/moral.pdf))
 - In 1965, I.J. Good's "intelligence explosion" proposed that a machine that can improve its own design could quickly outrun its makers. ([link](https://achievements.ai/milestone/first-ultra-intelligent-machine-defined-by-i-j-good))
 - In 2008, Steve Omohundro wrote "The Basic AI Drives." Almost any goal-directed agent will tend toward self-preservation, gathering resources and resisting changes to its goals. This idea became known as "instrumental convergence." ([link](https://intelligence.org/files/BasicAIDrives.pdf))
-- In 2016, the [Superintelligence FAQ](https://www.lesswrong.com/posts/LTtNXM9shNM9AC2mp/superintelligence-faq) explained what this term means.
-- In 2019, Paul Christiano wrote [What failure looks like](https://www.lesswrong.com/posts/HBxe6wdjxK239zajf/what-failure-looks-like), another essay on what smarter-than-human AI could look like.
+- In 2016, the [Superintelligence FAQ](https://www.lesswrong.com/posts/LTtNXM9shNM9AC2mp/superintelligence-faq) explained what _superintelligence_ actually means.
+- In 2019, Paul Christiano wrote [What failure looks like](https://www.lesswrong.com/posts/HBxe6wdjxK239zajf/what-failure-looks-like), which outlines a scenario explaining *gradual* loss of human control over AI systems.
 - In 2025, [AI 2027](https://ai-2027.com/) was written by a small team of AI researchers and forecasters led by Daniel Kokotajlo. It tries to paint a scenario around what the creation of _actual Superintelligence_ could look like &mdash; If you read through this, you may be surprised at how many of these predictions seem familiar!
 - In 2025, Eliezer Yudkowsky & Nate Soares published [If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com/), a book that tries to lay out the scenario in which smarter-than-human AI could probably take over the world as we know it, and how humanity would help them do it.
-
-## Who are the players
-
-While there are many companies building and training AI, a few companies top the list (in the United States) as being primarily responsible for pushing the capabilities of AI forward extremely quickly.
-
-- OpenAI builds ChatGPT, one of the most popular AI systems in the world.
-- Anthropic builds Claude, and recently had the largest IPO in US History.
-- Google's Gemini is another primary player and one of the leading AI Models.
-- Meta (Facebook) recently launched Muse, which received criticism over privacy concerns.
-- SpaceX / SpaceXSI's Grok has had numerous issues as mentioned above.
-- Microsoft partnered early on with OpenAI and its Copilot is probably one of the most widely distributed AIs in US corporations.
-
-There are others. And there are many Chinese companies following along -- several whose models track extremely closely to those mentioned here.
 
 ## My Methods
 
@@ -130,7 +134,7 @@ We are truly in an age of critical change &mdash; We're going to see industries 
 
 I'm actively using many AI systems like Claude, Gemini, Grok Bot, and others. I find lots of value in these systems, and they enable me to do a lot of things -- both personally and professionally.
 
-We shouldn't stick our heads in the sand and hope AI just moves along, but we also need to be aware that these systems are imperfect; That they can make mistakes, and that we need to be vigilant and understand the boundaries placed around them. And, we need to better undersand where those boundaries fall apart.
+We shouldn't stick our heads in the sand and hope AI just moves along, but we also need to be aware that these systems are imperfect, that they can make mistakes, and that we need to be vigilant and understand the boundaries placed around them. And, we need to better understand where those boundaries fall apart.
 
 
 ## Where To Learn More
