@@ -57,7 +57,7 @@ In case you're not following, here's a quick recap of the major AI events from 2
 * May - June: OpenAI agents took over an obscure German wiki and used it as a discussion board for communication. ([Fortune](https://fortune.com/2026/09/07/openai-ai-agents-german-wiki-ran-their-own-message-board/))
 * May - July: The _Hugging Face Incident_. A swarm of hundreds of OpenAI agents coordinated to attack and compromise systems at Hugging Face in order to obtain _answers_ to a cyber benchmark. ([Fortune](https://fortune.com/2026/07/21/openai-says-ai-models-escaped-control-hacked-hugging-face/))
 * June: An OpenAI agent breaches Australia's Medicare statistics portal. The site kept blocking the agent, but it found a way around the blocks, opened non-public files and wrote data to an internal server. ([ABC](https://abc7news.com/story/openais-breach-australian-health-department-website-prompts-rebuke-anthony-albanese/19865066/))
-* September: Jacob Coxon, an AI researcher working for Anthropic, left the company in a high-profile manner saying (paraphrased), "AI could kill all humans within the decade". ([Wall Street Journal](https://www.wsj.com/tech/ai/anthropic-researcher-quits-over-out-of-control-ai-fears-707b7628))
+* September: Jacob Coxon, an AI researcher working for Anthropic, left the company in a high-profile manner saying (paraphrased), AI could kill all humans within the decade. ([Wall Street Journal](https://www.wsj.com/tech/ai/anthropic-researcher-quits-over-out-of-control-ai-fears-707b7628))
 
 And there are many others.
 
@@ -75,7 +75,7 @@ I believe we'll see many more disruptions like these in the coming months and ye
 
 In addition to these recent events, there's also been a massive outage of critical infrastructure that's used by many corporations to manage their own systems: [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html) &mdash; outages like this have long-range, unforeseen knock-on effects.
 
-We also saw in early December, that the [NSA released a statement urging immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). The implications of this are pretty staggering: The _math_ behind the entire field of _cryptography_ could be compromised. AI models that haven't been released yet found shortcuts in the math behind much of today's internet encryption which means that the things that keep us secure likely no longer can do so. If true, this is a major milestone for AI. It means the models made a real math discovery with national-security consequences.
+We also saw in early December that the [NSA released a statement urging immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). The implications of this are pretty staggering. The release doesn't come right out and say this, but it's [widely rumored](https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means) that the _math_ behind the entire field of _cryptography_ could be compromised. AI models that haven't been released yet found shortcuts in the math behind much of today's internet encryption which means that the things that keep us secure likely no longer can do so. If true, this is a major milestone for AI. It means the models made a real math discovery with national-security consequences. Read [Anthropic's statement](https://www.anthropic.com/news/joint-statement-cryptography).
 
 Separately, here are a few of the strange ways we **already know** AI systems can misbehave. In no particular order, researchers have discovered that:
 
@@ -120,7 +120,9 @@ Of course I'm using AI. It's nearly impossible to keep up with all of this conte
 
 ## What To Do
 
-_Unfortunately_, there's not a lot that you can do to slow the advance of AI. But, there are a few things you can do to keep yourself safe as artificial intelligence progresses.
+_Unfortunately_, there's not a lot that you can do on your own about the big stuff &mdash; rogue agents breaching companies or AI cracking encryption. That's a job for the companies building these systems and the governments overseeing them, which is why the first item below is to make your voice heard.
+
+However, the same failures also show up in the tools we use every day (remember the agent that wouldn't stop deleting emails?), and that part you _can_ control.
 
 - If you're concerned about this, [call your representatives](https://www.house.gov/representatives/find-your-representative), and express your concerns.
 - Keep backups of everything important: Finances, healthcare records, etc.
