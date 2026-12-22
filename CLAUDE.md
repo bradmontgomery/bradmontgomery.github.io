@@ -16,11 +16,11 @@ the [`site`](https://github.com/bradmontgomery/site) static site generator.
 ```
 content/           # Source content (markdown)
   blog/<slug>/
-    index.md       # Blog posts (198 posts)
+    index.md       # Blog posts
   pages/
     about.md       # Static pages
     contact.md
-    services.md
+    projects.md
   texts/           # Plain text files
     humans.txt
     llms.txt
