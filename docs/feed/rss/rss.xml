@@ -1,5 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Brad Montgomery</title><link>https://bradmontgomery.net</link><description>a blog about tech, bikes, and occasionally food</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Sat, 12 Dec 2026 21:21:46 +0000</lastBuildDate><item><title>AI Misalignment</title><link>https://bradmontgomery.net/blog/ai-misalignment/</link><description>What AI misalignment is, what happened in 2026, and what regular people can do about it.</description><content:encoded>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Brad Montgomery</title><link>https://bradmontgomery.net</link><description>a blog about tech, bikes, and occasionally food</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Thu, 24 Dec 2026 18:41:38 +0000</lastBuildDate><item><title>Stop it with the noreply email</title><link>https://bradmontgomery.net/blog/stop-it-with-the-noreply-email/</link><description>Can we just stop the noreply now? We have the tools to do this the right way.</description><content:encoded>
+&lt;h2&gt;Do not reply is a kick in the nuts.&lt;/h2&gt;
+&lt;p&gt;We've all seen them. The emails from a &lt;code&gt;no-reply&lt;/code&gt; email adress. Your inbox is probably full of them now. If not, you probably have a lot of emails with a disclaimer like, &amp;quot;this inbox is not monitored&amp;quot;. We all hate our inbox for a number of reasons, and this is probably one of them.&lt;/p&gt;
+&lt;p&gt;Email was &lt;em&gt;meant to be a two-way communcation channel&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Too much of it now is just a one-way gush of stress-inducing, burdensome sludge we can't do anything about.&lt;/p&gt;
+&lt;p&gt;We get them from spam, email marketting, system notifications, billing notifications, and all sort of things that we &lt;em&gt;really should&lt;/em&gt; be able to reply to!&lt;/p&gt;
+&lt;p&gt;If you're emailing me about a bill, I should &lt;em&gt;absolutely&lt;/em&gt; be able to hit reply and ask questions or get support.&lt;/p&gt;
+&lt;p&gt;I have one right now from Apple (the king of user experience, huh?)! You see, I'm getting a new iPhone for Christmas, and it's sitting under the tree right now. I opted to &lt;em&gt;trade in&lt;/em&gt; my current phone, and they shipped me a box to send it back. But there's apparently a &lt;em&gt;deadline&lt;/em&gt; for that (just what I needed, another Christmas deadline). So I got this email from &lt;code&gt;do_not_reply@email.apple.com&lt;/code&gt;! &lt;strong&gt;WHY&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://bradmontgomery.net/blog/stop-it-with-the-noreply-email/apple-do-you-want.png" alt="do you want" /&gt;&lt;/p&gt;
+&lt;h2&gt;Ask a question I can't possibly anser&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;It literally asks a question&lt;/strong&gt;: Do you still want to trade in your device?&lt;/p&gt;
+&lt;p&gt;Yes, I do. Can I explain why? No I can't. This is a one-way message, and I'm actually pissed that I can't do anything about this. Nice job Apple, &lt;em&gt;you just ruined my Christmas&lt;/em&gt;.&lt;/p&gt;
+&lt;h2&gt;The reason we did this no longer exists&lt;/h2&gt;
+&lt;p&gt;Email was invented in a different era, and has &lt;em&gt;an implicit&lt;/em&gt; trust baked in. If you can email me, I should be able to email you.&lt;/p&gt;
+&lt;p&gt;I get that companies can't (ah-hem won't) staff positions that empowered to actually answser email and help their customers. We have AI systems now. Phone lines have long been automated. Stop it with the &lt;code&gt;do_not_reply&lt;/code&gt; and hook those emails up to an inbox that can &lt;em&gt;at least&lt;/em&gt; answer basic questions or route me to some way to &lt;em&gt;actually get customer support&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Or you know... &lt;em&gt;don't&lt;/em&gt; and just keep being a shitty company.&lt;/p&gt;
+</content:encoded><guid isPermaLink="false">https://bradmontgomery.net/blog/stop-it-with-the-noreply-email/</guid><pubDate>Thu, 24 Dec 2026 17:18:21 +0000</pubDate></item><item><title>AI Misalignment</title><link>https://bradmontgomery.net/blog/ai-misalignment/</link><description>What AI misalignment is, what happened in 2026, and what regular people can do about it.</description><content:encoded>
 &lt;h2&gt;Introduction&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;AI Misalignment&lt;/em&gt; is probably not a topic that most of us are discussing in our day-to-day lives. You may have seen it in the news, or you may have seen stories related to this topic and not realized what you were seeing.&lt;/p&gt;
 &lt;p&gt;The simple fact is that more and more of our news stories are reading like some far-off sci-fi scenario full of weird terms about AI and strange-sounding companies like Hugging Face. Unless you're immersed -- or indeed closely adjacent to this field -- all of these things just seem &lt;em&gt;weird&lt;/em&gt;.&lt;/p&gt;
@@ -1107,7 +1123,7 @@ f.write(output)&lt;/p&gt;
 &lt;li&gt;**Loop five (6 miles)**: uh, I wonder if I'll still make the cutoff if I walk this whole thing. My toe stopped hurting, I hope that's not a bad sign. Just jog for another mile. I still have Gu, have I really only had 2 this whole race? Oh man, I recognize this trail, we're only a mile from the end, let's do this!&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;I just can't imagine doing an event like this without friends, and I was lucky enough to accompany &lt;a href="https://twitter.com/thirstyrunner"&gt;Brian&lt;/a&gt;, &lt;a href="https://twitter.com/vonralls"&gt;Von&lt;/a&gt;, and &lt;a href="https://twitter.com/steelerrunner"&gt;Lynn&lt;/a&gt; on this journey. We all started the race together, and Von and I paced each other for the first 34 miles. Brian has been my training partner for so long, and were it not for him I would never have even considered doing anything like this. Thanks bud.&lt;/p&gt;
-&lt;p&gt;&lt;img src="//i.imgur.com/AoLQxIc.jpg" alt="Loop two after four hours, fourty minutes" /&gt;
+&lt;p&gt;&lt;img src="https://i.imgur.com/AoLQxIc.jpg" alt="Loop two after four hours, fourty minutes" /&gt;
 Von and I wrapping up the second loop&lt;/p&gt;
 &lt;p&gt;As a general rule, I think trail runners are a pretty friendly lot, and I ended up running the last 12 miles with a guy named Brandon. I'm pretty sure he was faster than me, but he seemed to like the company. Twelve miles &amp;amp; a conversation feels shorter than 12 alone. Wherever you are, thanks, man.&lt;/p&gt;
 &lt;p&gt;I crossed the finish line after 10 hours and 9 minutes. This was the most physically challenging thing I have ever done in my life. It felt amazing.&lt;/p&gt;
@@ -1126,7 +1142,7 @@ Von and I wrapping up the second loop&lt;/p&gt;
 &lt;li&gt;Fitbit Charge HR&lt;/li&gt;
 &lt;li&gt;My Bolle sport glasses with Rx / Transitions lenses.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="//i.imgur.com/QHFXN6Z.jpg" alt="My gear for the Mississippi Trails 50-miler" /&gt;
+&lt;p&gt;&lt;img src="https://i.imgur.com/QHFXN6Z.jpg" alt="My gear for the Mississippi Trails 50-miler" /&gt;
 Most of my gear for the first two loops of the race. I shed the long-sleeves later, and the CEP knee strap is not pictured.&lt;/p&gt;
 &lt;h2&gt;Training and diet&lt;/h2&gt;
 &lt;p&gt;I'm lucky to have friends that enjoy this activity. They make me better, and help me push my own limits. I've technically be training for this race for the past year (even though I didn't realize it at the time).&lt;/p&gt;
@@ -1148,7 +1164,7 @@ should seriously get in touch with him). My typical week looks something like th
 &lt;p&gt;It's now Thursday, and I feel 100% again. The day after the race was pretty miserable. My legs had a lot of soreness two days after, but I hit the gym and did an upper-body workout. On day three, I did deadlifts at the gym and the soreness was basically gone, though I did have a pretty major blister on my toe that was bugging me. Aside from the distance &amp;amp; speed, one my criteria for a successful race is, &amp;quot;to not feel like I'm going to die afterwards&amp;quot;. I feel like I've been lucky to achieve this with both of my ultras.&lt;/p&gt;
 &lt;p&gt;If you'd told me this time last year that I would have finished a 50-miler, I probably wouldn't have believed you. I'd always thought about the 50k, but 50 miles is a long way.&lt;/p&gt;
 &lt;p&gt;It's pretty amazing what you can accomplish with consistent training, a good diet, and amazing friends. See you on the trails.&lt;/p&gt;
-&lt;p&gt;&lt;img src="//i.imgur.com/RTgPWFj.jpg" alt="10 hours 9 minutes later" /&gt;
+&lt;p&gt;&lt;img src="https://i.imgur.com/RTgPWFj.jpg" alt="10 hours 9 minutes later" /&gt;
 Crossing the finish line.&lt;/p&gt;
 </description><guid isPermaLink="false">https://bradmontgomery.net/blog/50-miles/</guid><pubDate>Fri, 11 Mar 2016 12:56:30 +0000</pubDate></item><item><title>Young Coders at PyTennessee 2016</title><link>https://bradmontgomery.net/blog/young-coders-pytennessee-2016/</link><description>
 &lt;p&gt;On February 6, 2016 I had the pleasure of teaching the Young Coders class at
@@ -1529,7 +1545,7 @@ admin.site.register(models.Item, ItemAdmin)
 &lt;p&gt;However, if you write this, you'll soon notice something strange. The admin
 treats each &lt;code&gt;Item&lt;/code&gt;'s list of a keywords as a single option for the
 list filter! That means you get filter options like &lt;code&gt;['foo', 'bar']&lt;/code&gt; and &lt;code&gt;['foo', 'bar', 'bingo']&lt;/code&gt;. Yuck!&lt;/p&gt;
-&lt;p&gt;&lt;img src="//i.imgur.com/LePgVfd.png" alt="these are not the list filters you're looking for..." /&gt;
+&lt;p&gt;&lt;img src="https://i.imgur.com/LePgVfd.png" alt="these are not the list filters you're looking for..." /&gt;
 This is probably not what you had in mind.&lt;/p&gt;
 &lt;p&gt;What we really need to do, is to assemble a unique set of &lt;em&gt;all possible
 values&lt;/em&gt; for the entire collection of &lt;code&gt;Item&lt;/code&gt;s, then build a custom
@@ -1596,7 +1612,7 @@ this list is built dynamically (like most admin filters). If you use this code
 and don't see any filter options, don't fret! You need to add some keywords to
 your existing items, first. Edit an &lt;code&gt;Item&lt;/code&gt; then come back to the list
 view, and then you should see your keywords.&lt;/p&gt;
-&lt;p&gt;&lt;img src="//i.imgur.com/1NGOchj.png" alt="Working filters!" /&gt;
+&lt;p&gt;&lt;img src="https://i.imgur.com/1NGOchj.png" alt="Working filters!" /&gt;
 There! Doesn't that make more sense?&lt;/p&gt;
 &lt;p&gt;Hope this helps!&lt;/p&gt;
 </description><guid isPermaLink="false">https://bradmontgomery.net/blog/django-admin-filters-arrayfields/</guid><pubDate>Wed, 30 Sep 2015 22:42:44 +0000</pubDate></item><item><title>Disabling the Forms in Django Rest Framework's Browsable API</title><link>https://bradmontgomery.net/blog/disabling-forms-django-rest-frameworks-browsable-api/</link><description>
